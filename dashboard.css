@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(69, 249, 255);
+    margin:0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container{
+    height: 90%;
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+}
+
+.card {
+    background: #fff;
+    padding: 50px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0, 4, 6, rgba(0, 0, 0, 1);
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 20px;
+}
+
+th, td {
+    padding: 15px;
+    border: 2px solid #2a6c70;
+    text-align: center;
+}
+
+th {
+    background: rgb(12, 68, 131);
+    color: #fff;
+}
+
+form input, form select, form button{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 2px solid  #2a6c70;
+}
+
+form button {
+    background: rgb(26, 51, 97);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover{
+    background: rgb(0, 174, 255);
+}
+
+.logout {
+    display: inline-block;
+    background: rgb(13, 73, 129);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.logout:hover{
+background: rgb(44, 163, 241);
+}
